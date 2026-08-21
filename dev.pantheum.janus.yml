@@ -37,4 +37,4 @@ modules:
     sources:
       - type: git
         url: https://github.com/gholmann16/janus.git
-        commit: 680b1c68d23dc992eb2c9810ddb66c95de558f95
+        commit: d755c100910147efe1870b4f499b031e8f599b66
