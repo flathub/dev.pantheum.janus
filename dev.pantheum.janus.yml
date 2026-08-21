@@ -8,13 +8,16 @@ finish-args:
   - --share=ipc
   - --socket=fallback-x11
   - --socket=wayland
-  - --talk-name=org.gtk.vfs.*
-  - --filesystem=xdg-run/gvfsd
 
 modules:
   - name: gtksourceview
     cleanup:
       - /bin
+      - /include
+      - /lib/pkgconfig
+      - /share/gir-1.0
+      - /lib/girepository-1.0
+      - /share/man
     buildsystem: meson
     config-opts:
       - -Dvapi=false
@@ -34,4 +37,4 @@ modules:
     sources:
       - type: git
         url: https://github.com/gholmann16/janus.git
-        commit: 5a5ef2f00e0ed0fb72accbfe156326dd305e3d7d
+        commit: 680b1c68d23dc992eb2c9810ddb66c95de558f95
